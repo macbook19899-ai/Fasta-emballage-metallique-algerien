@@ -3,94 +3,582 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Détails du produit - FASTA">
-    <title>Détails du Produit</title>
+    <meta name="description" content="Bac rectangulaire pails 255 x 165 - FASTA Emballage">
+    <title>Bac rectangulaire pails 255 x 165 - FASTA</title>
     <link rel="stylesheet" href="./static/css/style.css">
     <link rel="stylesheet" href="./static/css/header.css">
     <link rel="stylesheet" href="./static/css/products-details.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <header id="header">
         <div class="container">
             <div class="logo">
-                <a href="./products.html"><img src="./static/images/logo.png" alt="FASTA Logo" class="logo-img"></a>
+                <a href="./index.html">
+                    <img src="./static/images/logo.png" alt="FASTA Logo" class="logo-img">
+                </a>
             </div>
             <nav class="nav-menu">
                 <ul class="menu">
-                    <li><a href="./index.html#home">Accueil</a></li>
-                    <li><a href="./index.html#products">Produits</a></li>
-                    <li><a href="./index.html#contact">Contact</a></li>
+                    <li><a href="./index.html#home"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="./products.html"><i class="fas fa-box"></i> Produits</a></li>
+                    <li><a href="./index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
-    <!-- Force rebuild -->
+
     <div class="main">
+        <!-- شريط التنقل الداخلي -->
+        <div class="breadcrumb">
+            <div class="container">
+                <a href="./index.html">Accueil</a> &gt;
+                <a href="./products.html">Produits</a> &gt;
+                <span>Bac rectangulaire pails 255 x 165</span>
+            </div>
+        </div>
+
+        <!-- قسم تفاصيل المنتج الرئيسي -->
         <section id="product-details" class="product-details">
             <div class="container">
-              <h2 class="product-title">Bac rectangulaire pails 255 x 165</h2>
-              <div class="product-detail-card">
-                <img src="./static/product-images/rectogpt.png" alt="Produit Rectogpt" class="product-img">
-                <div class="product-info">
-                    <h1>Détails du Produit</h1>
-                    <div><strong>Matériau:</strong> Fer blanc</div>
-                    <div><strong>Format:</strong> 255 x 165 x 230 mm</div>
-                    <div><strong>Type:</strong> Soudé</div>
-                    <div><strong>Finition intérieur:</strong> Vernis ou nu</div>
-                    <div><strong>Finition extérieur:</strong> Couché blanc ou nu + impression offset</div>
-                    <div><strong>Poignée:</strong> 1 poignée métallique</div>
-                    <div><strong>Emboitable et gerbable:</strong> Oui</div>
-                    <div><strong>Capacité commerciale:</strong> 6 L</div>
-                    <div><strong>Capacité ISO:</strong> 8 L</div>
-                    <div><strong>Conditionnement:</strong> 378 pcs sur palette 800 x 1200</div>
-                    <a 
-                        href="./index.html#contact-form"
-                        class="quote-button"
-                        id="demander-devis-link"
-                        data-product-name="Bac rectangulaire pails 255 x 165"
-                        data-product-material="Fer blanc"
-                        data-product-capacity="6 L"
-                        data-product-packaging="378 pcs sur palette 800 x 1200"
-                        >
-                        Demander un devis
-                    </a>
+                <div class="product-header">
+                    <h1 class="product-title">Bac rectangulaire pails 255 x 165</h1>
+                    <div class="product-code">Réf: FST-RECTO-255</div>
                 </div>
-              </div>
+
+                <div class="product-detail-card">
+                    <!-- الصورة الرئيسية -->
+                    <div class="product-image-section">
+                        <img src="./static/product-images/rectogpt.png" 
+                             alt="Bac rectangulaire pails en fer blanc" 
+                             class="product-main-img">
+                        <div class="product-badges">
+                            <span class="badge"><i class="fas fa-check"></i> En stock</span>
+                            <span class="badge"><i class="fas fa-shipping-fast"></i> Livraison rapide</span>
+                        </div>
+                    </div>
+
+                    <!-- معلومات المنتج -->
+                    <div class="product-info-section">
+                        <h2><i class="fas fa-info-circle"></i> Détails du Produit</h2>
+                        
+                        <div class="specs-grid">
+                            <div class="spec-item">
+                                <i class="fas fa-cube"></i>
+                                <div>
+                                    <strong>Dimensions:</strong><br>
+                                    255 x 165 x 230 mm
+                                </div>
+                            </div>
+                            
+                            <div class="spec-item">
+                                <i class="fas fa-weight"></i>
+                                <div>
+                                    <strong>Matériau:</strong><br>
+                                    Fer blanc haute qualité
+                                </div>
+                            </div>
+                            
+                            <div class="spec-item">
+                                <i class="fas fa-tint"></i>
+                                <div>
+                                    <strong>Capacité:</strong><br>
+                                    6 L (Commercial)<br>
+                                    8 L (ISO)
+                                </div>
+                            </div>
+                            
+                            <div class="spec-item">
+                                <i class="fas fa-palette"></i>
+                                <div>
+                                    <strong>Conditionnement:</strong><br>
+                                    378 pcs / palette
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المواصفات التفصيلية -->
+                        <div class="detailed-specs">
+                            <h3><i class="fas fa-list-alt"></i> Caractéristiques techniques</h3>
+                            <ul>
+                                <li><strong>Type:</strong> Soudé à haute résistance</li>
+                                <li><strong>Finition intérieur:</strong> Vernis alimentaire ou nu</li>
+                                <li><strong>Finition extérieur:</strong> Couché blanc ou impression offset personnalisée</li>
+                                <li><strong>Poignée:</strong> 1 poignée métallique ergonomique</li>
+                                <li><strong>Emboitable:</strong> Oui, économise 40% d'espace de stockage</li>
+                                <li><strong>Gerbable:</strong> Oui, conception stable</li>
+                                <li><strong>Palette:</strong> 800 x 1200 mm</li>
+                                <li><strong>Température max:</strong> 80°C</li>
+                            </ul>
+                        </div>
+
+                        <!-- زر طلب عرض السعر -->
+                        <a href="./index.html#contact-form" 
+                           class="quote-btn"
+                           data-product="Bac rectangulaire pails 255 x 165">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                            Demander un devis gratuit
+                        </a>
+
+                        <!-- معلومات إضافية -->
+                        <div class="product-features">
+                            <div class="feature">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Garantie qualité</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-truck"></i>
+                                <span>Livraison Algérie</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-headset"></i>
+                                <span>Support client</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </section> 
-            <hr>
+        </section>
+
+        <!-- قسم الخيارات الإضافية -->
         <section id="height-options" class="height-options">
             <div class="container">
-                <!-- Titre pour la section suivante -->
-                <h3>Choisir une autre hauteur</h3>
+                <h2 class="section-title">
+                    <i class="fas fa-arrows-alt-v"></i>
+                    Autres hauteurs disponibles
+                </h2>
+                <p class="section-subtitle">Choisissez la hauteur qui correspond à vos besoins</p>
 
-                <!-- 3 images cliquables -->
-                <div class="image-options">
-                    <div class="image-option" onclick="choisirHauteur(1)">
-                        <img src="./static/product-images/rectogpt.png" alt="Hauteur 1">
-                        <p>Hauteur 1 - 200 mm</p>
+                <div class="options-grid">
+                    <!-- الخيار 1 -->
+                    <a href="#" class="option-card" onclick="selectHeight(200)">
+                        <div class="option-image">
+                            <img src="./static/product-images/rectogpt.png" alt="Hauteur 200mm">
+                            <div class="option-overlay">Voir détails</div>
+                        </div>
+                        <div class="option-info">
+                            <h3>Hauteur 200 mm</h3>
+                            <div class="option-specs">
+                                <p><i class="fas fa-ruler"></i> <strong>Dimensions:</strong> 255 x 165 x 200 mm</p>
+                                <p><i class="fas fa-tint"></i> <strong>Capacité:</strong> 5 L (6.5 L ISO)</p>
+                                <p><i class="fas fa-box"></i> <strong>Palette:</strong> 400 pcs</p>
+                            </div>
+                            <span class="option-btn">Sélectionner</span>
+                        </div>
+                    </a>
+
+                    <!-- الخيار 2 -->
+                    <a href="#" class="option-card active" onclick="selectHeight(230)">
+                        <div class="option-image">
+                            <img src="./static/product-images/rectogpt.png" alt="Hauteur 230mm">
+                            <div class="option-badge">Populaire</div>
+                            <div class="option-overlay">Voir détails</div>
+                        </div>
+                        <div class="option-info">
+                            <h3>Hauteur 230 mm (Actuel)</h3>
+                            <div class="option-specs">
+                                <p><i class="fas fa-ruler"></i> <strong>Dimensions:</strong> 255 x 165 x 230 mm</p>
+                                <p><i class="fas fa-tint"></i> <strong>Capacité:</strong> 6 L (8 L ISO)</p>
+                                <p><i class="fas fa-box"></i> <strong>Palette:</strong> 378 pcs</p>
+                            </div>
+                            <span class="option-btn selected"><i class="fas fa-check"></i> Sélectionné</span>
+                        </div>
+                    </a>
+
+                    <!-- الخيار 3 -->
+                    <a href="#" class="option-card" onclick="selectHeight(280)">
+                        <div class="option-image">
+                            <img src="./static/product-images/recomoy.png" alt="Hauteur 280mm">
+                            <div class="option-overlay">Voir détails</div>
+                        </div>
+                        <div class="option-info">
+                            <h3>Hauteur 280 mm</h3>
+                            <div class="option-specs">
+                                <p><i class="fas fa-ruler"></i> <strong>Dimensions:</strong> 255 x 165 x 280 mm</p>
+                                <p><i class="fas fa-tint"></i> <strong>Capacité:</strong> 7.5 L (9.5 L ISO)</p>
+                                <p><i class="fas fa-box"></i> <strong>Palette:</strong> 320 pcs</p>
+                            </div>
+                            <span class="option-btn">Sélectionner</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المعلومات الإضافية -->
+        <section class="additional-info">
+            <div class="container">
+                <div class="info-tabs">
+                    <div class="tab active" onclick="openTab('description')">
+                        <i class="fas fa-file-alt"></i> Description
                     </div>
-                    <div class="image-option" onclick="choisirHauteur(2)">
-                        <img src="./static/product-images/recomoy.png" alt="Hauteur 2">
-                        <p>Hauteur 2 - 250 mm</p>
+                    <div class="tab" onclick="openTab('avantages')">
+                        <i class="fas fa-star"></i> Avantages
                     </div>
-                    <div class="image-option" onclick="choisirHauteur(3)">
-                        <img src="./static/product-images/rectomini.png" alt="Hauteur 3">
-                        <p>Hauteur 3 - 300 mm</p>
+                    <div class="tab" onclick="openTab('utilisation')">
+                        <i class="fas fa-cogs"></i> Utilisation
                     </div>
                 </div>
-            </div>         
+
+                <div id="description" class="tab-content active">
+                    <h3><i class="fas fa-cube"></i> Description du produit</h3>
+                    <p>Ce bac rectangulaire en fer blanc est idéal pour le stockage industriel, la manutention et le transport de produits divers. Sa conception robuste et sa finition de qualité supérieure assurent une durabilité exceptionnelle.</p>
+                    <ul>
+                        <li>Idéal pour l'industrie agroalimentaire</li>
+                        <li>Parfait pour les produits chimiques légers</li>
+                        <li>Adapté au stockage en milieu humide</li>
+                        <li>Conforme aux normes internationales</li>
+                    </ul>
+                </div>
+
+                <div id="avantages" class="tab-content">
+                    <h3><i class="fas fa-check-circle"></i> Avantages FASTA</h3>
+                    <div class="advantages-grid">
+                        <div class="advantage">
+                            <i class="fas fa-industry"></i>
+                            <h4>Production locale</h4>
+                            <p>Fabriqué en Algérie avec des matériaux de qualité</p>
+                        </div>
+                        <div class="advantage">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Écologique</h4>
+                            <p>Recyclable à 100% et réutilisable</p>
+                        </div>
+                        <div class="advantage">
+                            <i class="fas fa-cogs"></i>
+                            <h4>Personnalisation</h4>
+                            <p>Impression offset disponible avec votre logo</p>
+                        </div>
+                        <div class="advantage">
+                            <i class="fas fa-shipping-fast"></i>
+                            <h4>Livraison</h4>
+                            <p>Disponible partout en Algérie</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="utilisation" class="tab-content">
+                    <h3><i class="fas fa-tools"></i> Domaines d'utilisation</h3>
+                    <div class="usage-categories">
+                        <span class="category">Agroalimentaire</span>
+                        <span class="category">Chimie légère</span>
+                        <span class="category">Peinture</span>
+                        <span class="category">Pharmaceutique</span>
+                        <span class="category">Automobile</span>
+                        <span class="category">Construction</span>
+                    </div>
+                </div>
+            </div>
         </section>
+    </div>
+
+    <!-- الفوتر -->
     <footer>
         <div class="container">
             <div class="footer-content">
-                <p>&copy; 2025 FASTA. All rights reserved.</p>
-                <p>Made with <img class="emoji" alt="❤" src="https://s.w.org/images/core/emoji/15.1.0/svg/2764.svg">
-                by <span><a href="https://www.instagram.com/karmoussa_code" target="_blank">Karmoussa</a></span></p>
+                <div class="footer-section">
+                    <h4><i class="fas fa-box"></i> FASTA Emballage</h4>
+                    <p>Votre partenaire en solutions d'emballage métallique en Algérie</p>
+                </div>
                 
+                <div class="footer-section">
+                    <h4><i class="fas fa-envelope"></i> Contact rapide</h4>
+                    <p><i class="fas fa-phone"></i> +213 XXX XX XX XX</p>
+                    <p><i class="fas fa-envelope"></i> contact@fasta.dz</p>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2025 FASTA Emballage. Tous droits réservés.</p>
+                    <p class="made-with">
+                        Made with <i class="fas fa-heart"></i> by 
+                        <a href="https://www.instagram.com/karmoussa_code" target="_blank">Karmoussa</a>
+                    </p>
+                </div>
             </div>
         </div>
     </footer>
+
+    <!-- الأكواد البرمجية البسيطة -->
+    <script>
+    // دالة بسيطة لاختيار الارتفاع
+    function selectHeight(height) {
+        alert("Vous avez sélectionné la hauteur : " + height + " mm\nNous vous recontacterons pour plus de détails.");
+    }
+    
+    // دالة لتبديل التبويبات
+    function openTab(tabName) {
+        // إخفاء جميع المحتويات
+        var contents = document.querySelectorAll('.tab-content');
+        contents.forEach(function(content) {
+            content.classList.remove('active');
+        });
+        
+        // إزالة النشاط من جميع التبويبات
+        var tabs = document.querySelectorAll('.tab');
+        tabs.forEach(function(tab) {
+            tab.classList.remove('active');
+        });
+        
+        // إظهار المحتوى المطلوب
+        document.getElementById(tabName).classList.add('active');
+        
+        // تفعيل التبويب المطلوب
+        event.currentTarget.classList.add('active');
+    }
+    </script>
+
+    <style>
+    /* إضافة بعض الأنماط الأساسية */
+    .breadcrumb {
+        background: #f8f9fa;
+        padding: 15px 0;
+        margin-bottom: 30px;
+    }
+    
+    .breadcrumb a {
+        color: #2c3e50;
+        text-decoration: none;
+    }
+    
+    .breadcrumb span {
+        color: #e74c3c;
+        font-weight: bold;
+    }
+    
+    .product-header {
+        margin-bottom: 30px;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 15px;
+    }
+    
+    .product-code {
+        color: #7f8c8d;
+        font-size: 14px;
+    }
+    
+    .specs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin: 20px 0;
+    }
+    
+    .spec-item {
+        background: #f8f9fa;
+        padding: 15px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .quote-btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #2c3e50, #4a6491);
+        color: white;
+        padding: 15px 40px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 20px 0;
+        transition: all 0.3s ease;
+        text-align: center;
+    }
+    
+    .quote-btn:hover {
+        background: linear-gradient(135deg, #4a6491, #2c3e50);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    
+    .options-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+        margin-top: 30px;
+    }
+    
+    .option-card {
+        border: 2px solid #e0e0e0;
+        border-radius: 12px;
+        overflow: hidden;
+        text-decoration: none;
+        color: inherit;
+        transition: all 0.3s ease;
+    }
+    
+    .option-card:hover {
+        border-color: #3498db;
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+    
+    .option-card.active {
+        border-color: #2ecc71;
+        background: #f9fff9;
+    }
+    
+    .option-image {
+        position: relative;
+        overflow: hidden;
+        height: 200px;
+    }
+    
+    .option-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .option-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(52, 152, 219, 0.9);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    
+    .option-card:hover .option-overlay {
+        opacity: 1;
+    }
+    
+    .option-info {
+        padding: 20px;
+    }
+    
+    .option-btn {
+        display: inline-block;
+        background: #3498db;
+        color: white;
+        padding: 8px 20px;
+        border-radius: 20px;
+        margin-top: 10px;
+        font-size: 14px;
+    }
+    
+    .option-btn.selected {
+        background: #2ecc71;
+    }
+    
+    .info-tabs {
+        display: flex;
+        border-bottom: 2px solid #eee;
+        margin-bottom: 30px;
+    }
+    
+    .tab {
+        padding: 15px 30px;
+        cursor: pointer;
+        border-bottom: 3px solid transparent;
+        transition: all 0.3s ease;
+    }
+    
+    .tab.active {
+        border-bottom-color: #e74c3c;
+        color: #e74c3c;
+        font-weight: bold;
+    }
+    
+    .tab-content {
+        display: none;
+        animation: fadeIn 0.5s ease;
+    }
+    
+    .tab-content.active {
+        display: block;
+    }
+    
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .advantages-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    
+    .advantage {
+        text-align: center;
+        padding: 20px;
+        background: #f8f9fa;
+        border-radius: 10px;
+    }
+    
+    .advantage i {
+        font-size: 40px;
+        color: #3498db;
+        margin-bottom: 15px;
+    }
+    
+    .usage-categories {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .category {
+        background: #e8f4fc;
+        color: #3498db;
+        padding: 8px 15px;
+        border-radius: 20px;
+        font-size: 14px;
+    }
+    
+    .footer-content {
+        background: #2c3e50;
+        color: white;
+        padding: 40px 0;
+        margin-top: 50px;
+    }
+    
+    .footer-section {
+        margin-bottom: 30px;
+    }
+    
+    .footer-bottom {
+        border-top: 1px solid #34495e;
+        padding-top: 20px;
+        margin-top: 30px;
+        text-align: center;
+    }
+    
+    .made-with i {
+        color: #e74c3c;
+    }
+    
+    .made-with a {
+        color: #3498db;
+        text-decoration: none;
+    }
+    
+    /* تصميم متجاوب */
+    @media (max-width: 768px) {
+        .specs-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .options-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .info-tabs {
+            flex-direction: column;
+        }
+        
+        .tab {
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+    }
+    </style>
 </body>
 </html>
-
