@@ -4,14 +4,25 @@ let lastScroll = 0;
 
 window.addEventListener('scroll', () => {
     const currentScroll = window.pageYOffset;
-    
-    if (currentScroll > lastScroll) {
+    const menuOpen = document.querySelector('.nav-menu.active');
+
+    navbar.classList.toggle('scrolled', currentScroll > 10);
+
+    if (!menuOpen && currentScroll > lastScroll && currentScroll > 200) {
         navbar.style.transform = 'translateY(-100%)';
     } else {
         navbar.style.transform = 'translateY(0)';
     }
-    
+
     lastScroll = currentScroll;
+});
+
+// Fermer le menu mobile après un clic sur un lien
+document.querySelectorAll('.nav-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+        const nav = document.querySelector('.nav-menu');
+        if (nav) nav.classList.remove('active');
+    });
 });
 
 // Mission Image Animation
