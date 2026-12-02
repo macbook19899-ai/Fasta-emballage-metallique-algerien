@@ -3,21 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="FASTA - Solutions d'emballage métallique leader en Algérie. Fournissant des emballages métalliques innovants et durables pour diverses industries.">
-    <title>FASTA - Solutions d'Emballage Métallique</title>
+    <meta name="description" content="FASTA Emballage - Fabricant d'emballages métalliques en fer blanc à Constantine, Algérie : bacs, bidons, boîtes et canettes pour la peinture, le mastic et l'industrie.">
+    <title>FASTA Emballage — Fabricant d'emballages métalliques en Algérie</title>
     <link rel="icon" type="image/png" sizes="70x70" href="./static/images/tiny_logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./static/css/style.css">
     <link rel="stylesheet" href="./static/css/header.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- <script src="index.js"></script> -->
-    <script type="text/javascript"
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-    </script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script type="text/javascript">
     (function(){
-        emailjs.init({
-            publicKey: "VU8nbJFfMchRUJ_Ab",
-        });
+        emailjs.init({ publicKey: "VU8nbJFfMchRUJ_Ab" });
     })();
     </script>
 </head>
@@ -25,149 +23,207 @@
     <header id="header">
         <div class="container">
             <div class="logo">
-                <a href="#"><img src="./static/images/logo.png" alt="FASTA Logo" class="logo-img"></a>
+                <a href="#home"><img src="./static/images/logo.png" alt="FASTA Emballage" class="logo-img"></a>
             </div>
             <nav class="nav-menu">
                 <ul class="menu">
                     <li><a href="#home" class="active">Accueil</a></li>
-                    <li><a href="#about">À Propos</a></li>
+                    <li><a href="#about">À propos</a></li>
                     <li><a href="#products">Produits</a></li>
                     <li><a href="#industries">Industries</a></li>
                     <li><a href="#sustainability">Durabilité</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact" class="nav-cta">Demander un devis</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu">
+            <button class="mobile-menu" aria-label="Menu">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
         </div>
     </header>
+
     <div class="main">
+        <!-- HERO -->
         <section id="home" class="hero">
             <div class="container">
-                <h1>Innovation en Emballage Métallique</h1>
-                <p>Leader des solutions d'emballage métallique durables en Algérie</p>
-                <a href="#contact" class="cta-button">Contactez-nous</a>
+                <div class="hero-content">
+                    <span class="eyebrow">Fabricant algérien · Constantine</span>
+                    <h1>L'emballage métallique <span>fabriqué en Algérie</span></h1>
+                    <p>Bacs, bidons, boîtes et canettes en fer blanc pour les industries de la peinture, du mastic et de la décoration.</p>
+                    <div class="hero-actions">
+                        <a href="#products" class="btn btn-primary">Voir nos produits <i class="fas fa-arrow-right"></i></a>
+                        <a href="https://wa.me/213661774079" target="_blank" class="btn btn-ghost"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-tile tall"><img src="./static/product-images/rectogpt.png" alt="Bac rectangulaire"></div>
+                    <div class="hero-tile"><img src="./static/product-images/conique.png" alt="Bidon conique"></div>
+                    <div class="hero-tile"><img src="./static/product-images/dul2.png" alt="Bidon"></div>
+                </div>
             </div>
         </section>
 
+        <!-- ATOUTS -->
+        <section class="highlights">
+            <div class="container">
+                <div class="highlights-grid">
+                    <div class="highlight">
+                        <i class="fas fa-layer-group"></i>
+                        <div><strong>Fer blanc</strong><span>Matière solide et durable</span></div>
+                    </div>
+                    <div class="highlight">
+                        <i class="fas fa-print"></i>
+                        <div><strong>Impression offset</strong><span>Votre marque sur l'emballage</span></div>
+                    </div>
+                    <div class="highlight">
+                        <i class="fas fa-industry"></i>
+                        <div><strong>Production locale</strong><span>El Khroub, Constantine</span></div>
+                    </div>
+                    <div class="highlight">
+                        <i class="fas fa-recycle"></i>
+                        <div><strong>100% recyclable</strong><span>Un emballage responsable</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- À PROPOS -->
         <section id="about" class="about">
             <div class="container">
-                <h2>À Propos de FASTA</h2>
                 <div class="about-content">
                     <div class="about-text">
-                        <p>Depuis notre création, FASTA est à l'avant-garde de l'innovation en matière d'emballage métallique en Algérie. Nous combinons l'artisanat traditionnel et la technologie moderne pour offrir des solutions d'emballage exceptionnelles.</p>
-                        <h3>Notre Mission</h3>
-                        <p>Fournir des solutions d'emballage métallique durables et de haute qualité qui répondent aux besoins de nos clients tout en maintenant les plus hauts standards de responsabilité environnementale.</p>
+                        <span class="eyebrow">À propos de FASTA</span>
+                        <h2>Un savoir-faire industriel au service de vos produits</h2>
+                        <p>FASTA conçoit et fabrique des emballages métalliques en Algérie. Nous combinons le savoir-faire du métier et des équipements modernes pour livrer des emballages fiables, réguliers et adaptés à vos besoins.</p>
+                        <h3>Notre mission</h3>
+                        <p>Fournir des emballages métalliques durables et de haute qualité, qui protègent vos produits et valorisent votre marque, tout en respectant l'environnement.</p>
+                        <a href="#contact" class="btn btn-dark">Parler à notre équipe</a>
                     </div>
                     <div class="about-image">
-                        <img src="./static/images/team.png" alt="team work" width="500">
+                        <img src="./static/images/team.png" alt="L'équipe FASTA à l'usine">
+                        <div class="about-badge">
+                            <i class="fas fa-check"></i>
+                            <div><strong>Contrôle qualité</strong><span>À chaque étape de production</span></div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- PRODUITS -->
         <section id="products" class="products">
             <div class="container">
-              <h2>Nos Produits</h2>
-              <div class="product-grid">
-                
-                <div class="product-card">
-                    <a href="./product-details.html" style="text-decoration: none; color: inherit;">
-                        <img src="./static/product-images/rectogpt.png" alt="Bac rectangulaire pails 255 x 165">
-                        <h3>Bac rectangulaire pails 255 x 165</h3>
-                        <p><strong>Matériau:</strong> Fer blanc</p>
-                        <p><strong>Capacité:</strong> 16 L</p>
-                        <button>Détails & Devis</button>
-                    </a>
+                <div class="section-head">
+                    <span class="eyebrow">Catalogue</span>
+                    <h2>Nos produits</h2>
+                    <p>Des emballages en fer blanc pour chaque usage. Cliquez sur un produit pour voir les détails et demander un devis.</p>
                 </div>
-          
-                <div class="product-card">
-                    <a href="./Bidon-rectangulaire-details.html" style="text-decoration: none; color: inherit;">
-                        <img src="./static/product-images/Bidon-rectangulaire.png" alt="Bidon-rectangulaire">
-                        <h3>Bidon rectangulaire</h3>
-                        <p><strong>Matériau:</strong> Fer blanc</p>
-                        <p><strong>Capacité:</strong> 3L</p>
-                        <button>Détails & Devis</button>
-                    </a>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <a href="./product-details.html" style="text-decoration: none; color: inherit;">
+                            <img src="./static/product-images/rectogpt.png" alt="Bac rectangulaire pails 255 x 165">
+                            <h3>Bac rectangulaire pails 255 x 165</h3>
+                            <p><strong>Matériau :</strong> Fer blanc</p>
+                            <p><strong>Capacité :</strong> 16 L</p>
+                            <button>Détails & devis</button>
+                        </a>
+                    </div>
+                    <div class="product-card">
+                        <a href="./Bidon-rectangulaire-details.html" style="text-decoration: none; color: inherit;">
+                            <img src="./static/product-images/Bidon-rectangulaire.png" alt="Bidon rectangulaire">
+                            <h3>Bidon rectangulaire</h3>
+                            <p><strong>Matériau :</strong> Fer blanc</p>
+                            <p><strong>Capacité :</strong> 3 L</p>
+                            <button>Détails & devis</button>
+                        </a>
+                    </div>
+                    <div class="product-card">
+                        <a href="./Bidon-conique.html" style="text-decoration: none; color: inherit;">
+                            <img src="./static/product-images/conique.png" alt="Bidon conique 1 jonc ø 292">
+                            <h3>Bidon conique 1 jonc ø 292</h3>
+                            <p><strong>Matériau :</strong> Fer blanc</p>
+                            <p><strong>Capacité :</strong> 20 L</p>
+                            <button>Détails & devis</button>
+                        </a>
+                    </div>
                 </div>
-    
-          
-                <div class="product-card">
-                    <a href="./Bidon-conique.html" style="text-decoration: none; color: inherit;">
-                        <img src="./static/product-images/conique.png" alt="Bidon conique 1 jonc ø 292">
-                        <h3>Bidon conique 1 jonc ø 292</h3>
-                        <p><strong>Matériau:</strong> Fer blanc</p>
-                        <p><strong>Capacité:</strong> 20 L</p>
-                        <button>Détails & Devis</button>
-                    </a>
+                <div class="show-more-container">
+                    <a href="./products.html" class="show-more-btn">Voir tous les produits <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
-            <div class="show-more-container">
-                <a href="./products.html" class="show-more-btn">Voir plus</a>
-            </div> 
         </section>
-          
 
+        <!-- INDUSTRIES -->
         <section id="industries" class="industries">
             <div class="container">
-                <h2>Industries Servies</h2>
+                <div class="section-head">
+                    <span class="eyebrow">Secteurs</span>
+                    <h2>Industries servies</h2>
+                    <p>Nos emballages accompagnent les fabricants dans plusieurs secteurs.</p>
+                </div>
                 <div class="industry-grid">
                     <div class="industry-card">
-                        <i class="icon-paint"></i>
-                        <h3>Industrie de Peinture</h3>
+                        <i class="fas fa-paint-roller"></i>
+                        <h3>Peinture</h3>
+                        <p>Bacs et bidons pour peintures, vernis et enduits.</p>
                     </div>
                     <div class="industry-card">
-                        <i class="icon-toy"></i>
-                        <h3>Industrie du Jouet</h3>
+                        <i class="fas fa-puzzle-piece"></i>
+                        <h3>Jouet</h3>
+                        <p>Boîtes métalliques solides et décoratives.</p>
                     </div>
                     <div class="industry-card">
-                        <i class="icon-decoration"></i>
-                        <h3>Industrie de Décoration</h3>
+                        <i class="fas fa-gem"></i>
+                        <h3>Décoration</h3>
+                        <p>Emballages personnalisés avec impression offset.</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- DURABILITÉ -->
         <section id="sustainability" class="sustainability">
             <div class="container">
-                <h2>Notre Engagement pour la Durabilité</h2>
+                <div class="section-head">
+                    <span class="eyebrow">Engagement</span>
+                    <h2>Notre engagement pour la durabilité</h2>
+                    <p>Le métal se recycle à l'infini. Nous produisons de façon responsable.</p>
+                </div>
                 <div class="sustainability-content">
                     <div class="sustainability-card">
                         <i class="fas fa-recycle"></i>
-                        <h3>Matériaux Recyclables</h3>
-                        <p>Solutions d'emballage métallique 100% recyclables</p>
+                        <h3>Matériaux recyclables</h3>
+                        <p>Des emballages métalliques 100% recyclables.</p>
                     </div>
                     <div class="sustainability-card">
                         <i class="fas fa-bolt"></i>
-                        <h3>Efficacité Énergétique</h3>
-                        <p>Processus de production modernes pour réduire la consommation d'énergie</p>
+                        <h3>Efficacité énergétique</h3>
+                        <p>Des procédés de production modernes pour réduire la consommation d'énergie.</p>
                     </div>
                     <div class="sustainability-card">
                         <i class="fas fa-leaf"></i>
-                        <h3>Réduction des Déchets</h3>
-                        <p>Fabrication optimisée pour minimiser les déchets</p>
+                        <h3>Réduction des déchets</h3>
+                        <p>Une fabrication optimisée pour limiter les chutes de métal.</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- CONTACT -->
         <section id="contact" class="contact">
             <div class="container">
-                <h2>Contactez-nous</h2>
+                <div class="section-head">
+                    <span class="eyebrow">Contact</span>
+                    <h2>Demandez votre devis</h2>
+                    <p>Dites-nous ce dont vous avez besoin : nous vous répondons rapidement.</p>
+                </div>
                 <div class="contact-content">
                     <div class="contact-info">
-                        <h3>Prenez Contact</h3>
+                        <h3>Nos coordonnées</h3>
                         <div class="contact-item">
-                            <p class="label"><i class="fas fa-phone-alt"></i> Télephone</p>
-                            <p class="value" onclick="copyPhoneNumber()" style="cursor: pointer;">+213 661 77 40 79</p>
-                        </div>
-                        <hr>
-                        <div class="social-links">
-                            <a href="https://www.facebook.com/share/1BjUup5ZY6/" target="_blank"><i class="fab fa-facebook"></i></a>
-                            <a href="https://wa.me/213661774079" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                            <p class="label"><i class="fas fa-phone-alt"></i> Téléphone</p>
+                            <p class="value"><a href="tel:+213661774079">+213 661 77 40 79</a></p>
                         </div>
                         <hr>
                         <div class="contact-item">
@@ -177,39 +233,71 @@
                         <hr>
                         <div class="contact-item">
                             <p class="label"><i class="fas fa-map-marker-alt"></i> Adresse</p>
-                            <p class="value"><a href="https://maps.app.goo.gl/xNGq4S4bEQfPaLpr9" target="_blank">Oed Hamimime, El kheroub, Constantine, ALGÉRIE</a></p>
+                            <p class="value"><a href="https://maps.app.goo.gl/xNGq4S4bEQfPaLpr9" target="_blank">Oued Hamimime, El Khroub, Constantine, Algérie</a></p>
+                        </div>
+                        <hr>
+                        <div class="social-links">
+                            <a class="whatsapp" href="https://wa.me/213661774079" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a class="facebook" href="https://www.facebook.com/share/1BjUup5ZY6/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                         </div>
                     </div>
 
-                <form id="contact-form" class="contact-form">
-                    <input type="text" id="name-input" name="name" placeholder="Name" required>
-                    <input type="email" id="email-input" name="email" placeholder="Email" required>
-                    <input type="tel" id="phone-input" name="phone" placeholder="Phone">
-                    <textarea id="message-input" name="message" placeholder="Message" required></textarea>
-                    <button type="submit" class="submit-button">Envoyer le Message</button>
-                </form>   
-                 
-                <script type="module" src="./src/contact-form-handler.js"></script>
-                
-                <div class="map-container">
-                    <h3>Localisation</h3>
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3637.5811176412744!2d6.672763609152007!3d36.30308488144728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzbCsDE4JzExLjgiTiA2wrA0MCczMy40IkU!5e1!3m2!1sfr!2sdz!4v1742038359165!5m2!1sfr!2sdz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <form id="contact-form" class="contact-form">
+                        <h3>Envoyez-nous un message</h3>
+                        <div class="form-row">
+                            <input type="text" id="name-input" name="name" placeholder="Nom / Entreprise" required>
+                            <input type="tel" id="phone-input" name="phone" placeholder="Téléphone">
+                        </div>
+                        <input type="email" id="email-input" name="email" placeholder="E-mail" required>
+                        <textarea id="message-input" name="message" placeholder="Produit, quantité, impression souhaitée…" required></textarea>
+                        <button type="submit" class="submit-button">Envoyer la demande</button>
+                    </form>
+
+                    <div class="map-container">
+                        <h3>Localisation</h3>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3637.5811176412744!2d6.672763609152007!3d36.30308488144728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzbCsDE4JzExLjgiTiA2wrA0MCczMy40IkU!5e1!3m2!1sfr!2sdz!4v1742038359165!5m2!1sfr!2sdz" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localisation FASTA"></iframe>
+                    </div>
                 </div>
             </div>
         </section>
-
     </div>
+
     <footer>
         <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="./static/images/logo.png" alt="FASTA">
+                    <p>Fabricant d'emballages métalliques en fer blanc à Constantine, Algérie.</p>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="./products.html">Produits</a></li>
+                        <li><a href="#industries">Industries</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+213661774079">+213 661 77 40 79</a></li>
+                        <li><a href="mailto:Fastaemballage@yahoo.com">Fastaemballage@yahoo.com</a></li>
+                        <li>El Khroub, Constantine</li>
+                    </ul>
+                </div>
+            </div>
             <div class="footer-content">
-                <p>&copy; 2025 FASTA. All rights reserved.</p>
-                <p>Made with <img class="emoji" alt="❤" src="https://s.w.org/images/core/emoji/15.1.0/svg/2764.svg">
-                by <span><a href="https://www.linkedin.com/in/imane-hamidani-15465b219" target="_blank">Imane Hamidani</a></span></p>
+                <p>&copy; <span id="year">2026</span> FASTA Emballage. Tous droits réservés.</p>
+                <p>Made with <img class="emoji" alt="❤" src="https://s.w.org/images/core/emoji/15.1.0/svg/2764.svg"> by <span><a href="https://www.linkedin.com/in/imane-hamidani-15465b219" target="_blank">Imane Hamidani</a></span></p>
             </div>
         </div>
     </footer>
+
+    <a href="https://wa.me/213661774079" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
     <script type="module" src="./src/main.js"></script>
     <script type="module" src="./src/contact-form-handler.js"></script>
 </body>
 </html>
-
