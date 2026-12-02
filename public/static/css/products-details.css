@@ -56,7 +56,7 @@
     text-decoration: none;
     margin-top: 20px;
     padding: 14px 28px;
-    background-color: #2a8b8b;
+    background-color: #e0702a;
     color: white;
     border: none;
     border-radius: 30px;
@@ -67,7 +67,7 @@
   }
   
   .quote-button:hover {
-    background-color: #1d5c5c;
+    background-color: #c45c1b;
     transform: scale(1.05);
   }
   
