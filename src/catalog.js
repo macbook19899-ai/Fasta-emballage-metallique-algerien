@@ -55,6 +55,8 @@ function renderHome() {
     if (latest) {
         const list = [...PRODUCTS].sort((a, b) => (b.added || '').localeCompare(a.added || '')).slice(0, 3);
         latest.innerHTML = list.map(productCard).join('');
+        const section = latest.closest('section');
+        if (section) section.style.display = list.length ? '' : 'none';
     }
 }
 
