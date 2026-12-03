@@ -1,7 +1,14 @@
 # Redirections pour les pages HTML statiques
 /products /products.html 200
-/product-details /product-details.html 200
+/product-details /produit.html?id=bac-rectangulaire-255 301!
+
+# Anciennes pages produits -> nouvelle fiche produit
+/product-details.html /produit.html?id=bac-rectangulaire-255 301!
+/Bidon-rectangulaire-details.html /produit.html?id=bidon-rectangulaire-3l 301!
+/Bidon-conique.html /produit.html?id=bidon-conique-20l 301!
+/boite-cylendrique.html /produit.html?id=boite-ronde-153 301!
+/duliant.html /produit.html?id=duliant-5l 301!
+/canette.html /produit.html?id=canette-1l 301!
 
 # Fallback pour les erreurs 404
 /* /index.html 404
-
