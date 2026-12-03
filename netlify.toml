@@ -8,10 +8,42 @@
   to = "/products.html"
   status = 200
 
+# Anciennes pages produits -> nouvelle fiche produit
 [[redirects]]
-  from = "/product-details"
-  to = "/product-details.html"
-  status = 200
+  from = "/product-details.html"
+  to = "/produit.html?id=bac-rectangulaire-255"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/Bidon-rectangulaire-details.html"
+  to = "/produit.html?id=bidon-rectangulaire-3l"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/Bidon-conique.html"
+  to = "/produit.html?id=bidon-conique-20l"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/boite-cylendrique.html"
+  to = "/produit.html?id=boite-ronde-153"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/duliant.html"
+  to = "/produit.html?id=duliant-5l"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/canette.html"
+  to = "/produit.html?id=canette-1l"
+  status = 301
+  force = true
 
 # Gestion des erreurs 404 - rediriger vers la page d'accueil
 [[redirects]]
