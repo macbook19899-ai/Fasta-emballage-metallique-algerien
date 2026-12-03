@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fiche produit FASTA Emballage, fabricant d'emballages métalliques en Algérie.">
+    <title>Produit — FASTA Emballage</title>
+    <link rel="icon" type="image/png" sizes="70x70" href="./static/images/tiny_logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./static/css/style.css">
+    <link rel="stylesheet" href="./static/css/header.css">
+    <link rel="stylesheet" href="./static/css/catalog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <a href="./index.html"><img src="./static/images/logo.png" alt="FASTA Emballage" class="logo-img"></a>
+            </div>
+            <nav class="nav-menu">
+                <ul class="menu">
+                    <li><a href="./index.html">Accueil</a></li>
+                    <li><a href="./products.html" class="active">Produits</a></li>
+                    <li><a href="./index.html#about">À propos</a></li>
+                    <li><a href="./index.html#industries">Industries</a></li>
+                    <li><a href="./index.html#contact" class="nav-cta">Demander un devis</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="main">
+        <section class="product-page">
+            <div class="container" id="product-root"></div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="./static/images/logo.png" alt="FASTA">
+                    <p>Fabricant d'emballages métalliques en fer blanc à Constantine, Algérie.</p>
+                </div>
+                <div>
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="./index.html#about">À propos</a></li>
+                        <li><a href="./products.html">Produits</a></li>
+                        <li><a href="./index.html#industries">Industries</a></li>
+                        <li><a href="./index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+213661774079">+213 661 77 40 79</a></li>
+                        <li><a href="mailto:Fastaemballage@yahoo.com">Fastaemballage@yahoo.com</a></li>
+                        <li>El Khroub, Constantine</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-content">
+                <p>&copy; <span id="year">2026</span> FASTA Emballage. Tous droits réservés.</p>
+                <p>Made with <img class="emoji" alt="❤" src="https://s.w.org/images/core/emoji/15.1.0/svg/2764.svg"> by <span><a href="https://www.linkedin.com/in/imane-hamidani-15465b219" target="_blank">Imane Hamidani</a></span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/213661774079" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script type="module" src="./src/main.js"></script>
+    <script type="module" src="./src/catalog.js"></script>
+</body>
+</html>
