@@ -10,14 +10,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         products: resolve(__dirname, 'products.html'),
-        productDetails: resolve(__dirname, 'product-details.html'),
-        bidonRectangulaireDetails: resolve(__dirname, 'Bidon-rectangulaire-details.html'),
-        bidonConique: resolve(__dirname, 'Bidon-conique.html'), 
-        boitecylindrique: resolve(__dirname, 'boite-cylendrique.html'),
-        duliantDetails: resolve(__dirname, 'duliant.html'),
-        canette: resolve(__dirname, 'canette.html'),
-        // Ajoutez cette ligne
-        // Ajoutez d'autres pages de détails ici si vous en avez
+        produit: resolve(__dirname, 'produit.html'),
       },
       output: {
         assetFileNames: 'assets/[name]-[hash][extname]',
