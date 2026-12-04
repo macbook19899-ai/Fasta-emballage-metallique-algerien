@@ -149,7 +149,13 @@ function renderProduct() {
 
     <div class="product-layout">
         <div class="product-gallery">
-            <div class="product-main-img"><img id="main-img" src="${esc(p.images[0])}" alt="${esc(p.name)}"></div>
+            <div class="product-main-img">
+                <img id="main-img" src="${esc(p.images[0])}" alt="${esc(p.name)}">
+                ${p.images.length > 1 ? `
+                <button class="gal-arrow gal-prev" aria-label="Photo précédente"><i class="fas fa-chevron-left"></i></button>
+                <button class="gal-arrow gal-next" aria-label="Photo suivante"><i class="fas fa-chevron-right"></i></button>
+                <span class="gal-count"><span id="gal-index">1</span> / ${p.images.length}</span>` : ''}
+            </div>
             ${p.images.length > 1 ? `<div class="product-thumbs">${p.images.map((src, i) => `<button class="${i === 0 ? 'active' : ''}" data-src="${esc(src)}"><img src="${esc(src)}" alt=""></button>`).join('')}</div>` : ''}
         </div>
 
@@ -181,13 +187,35 @@ function renderProduct() {
         <div class="product-grid">${similar.map(productCard).join('')}</div>
     </div>` : ''}`;
 
-    root.querySelectorAll('.product-thumbs button').forEach((b) => {
-        b.addEventListener('click', () => {
-            document.getElementById('main-img').src = b.dataset.src;
-            root.querySelectorAll('.product-thumbs button').forEach((x) => x.classList.remove('active'));
-            b.classList.add('active');
+    // Galerie : flèches, miniatures, clavier et glissement
+    let idx = 0;
+    const show = (i) => {
+        idx = (i + p.images.length) % p.images.length;
+        document.getElementById('main-img').src = p.images[idx];
+        const counter = document.getElementById('gal-index');
+        if (counter) counter.textContent = idx + 1;
+        root.querySelectorAll('.product-thumbs button').forEach((x, j) => x.classList.toggle('active', j === idx));
+    };
+    root.querySelectorAll('.product-thumbs button').forEach((b, j) => b.addEventListener('click', () => show(j)));
+    const prev = root.querySelector('.gal-prev');
+    const next = root.querySelector('.gal-next');
+    if (prev) prev.addEventListener('click', () => show(idx - 1));
+    if (next) next.addEventListener('click', () => show(idx + 1));
+    if (p.images.length > 1) {
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') show(idx - 1);
+            if (e.key === 'ArrowRight') show(idx + 1);
         });
-    });
+        const box = root.querySelector('.product-main-img');
+        let startX = null;
+        box.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+        box.addEventListener('touchend', (e) => {
+            if (startX === null) return;
+            const dx = e.changedTouches[0].clientX - startX;
+            if (Math.abs(dx) > 40) show(dx < 0 ? idx + 1 : idx - 1);
+            startX = null;
+        });
+    }
 }
 
 renderHome();
