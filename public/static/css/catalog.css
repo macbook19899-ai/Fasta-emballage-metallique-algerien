@@ -206,6 +206,40 @@ a.product-card {
 }
 
 .product-main-img img { width: 100%; height: 100%; object-fit: contain; padding: 28px; }
+.product-main-img { position: relative; }
+
+.gal-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: rgba(255,255,255,0.95);
+    color: var(--ink);
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(17,20,24,0.12);
+    transition: background 0.2s, color 0.2s;
+}
+
+.gal-arrow:hover { background: var(--ink); color: #fff; }
+.gal-prev { left: 14px; }
+.gal-next { right: 14px; }
+
+.gal-count {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(17,20,24,0.75);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
 
 .product-thumbs { display: flex; gap: 12px; margin-top: 14px; flex-wrap: wrap; }
 
