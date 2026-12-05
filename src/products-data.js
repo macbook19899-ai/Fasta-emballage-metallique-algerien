@@ -53,5 +53,21 @@ export const PRODUCTS = [
             ['Usage', 'Mastic']
         ],
         added: '2026-12-04'
+    },
+    {
+        id: 'boite-diluant-1l',
+        cat: 'peinture',
+        name: 'Boîte diluant 1 L',
+        short: 'Boîte cylindrique en fer blanc pour diluant, avec bouchon verseur en plastique. Hauteur fabriquée selon votre demande.',
+        images: ['./static/product-images/diluant-1l.webp', './static/product-images/diluant-1l-bouchon.webp', './static/product-images/bouchon-verseur.webp'],
+        specs: [
+            ['Matériau', 'Fer blanc'],
+            ['Capacité', '1 L'],
+            ['Diamètre', '84 mm'],
+            ['Hauteur', 'Sur mesure, selon la demande'],
+            ['Fermeture', 'Bouchon verseur en plastique'],
+            ['Usage', 'Diluant']
+        ],
+        added: '2026-12-05'
     }
 ];
