@@ -45,7 +45,7 @@ export const PRODUCTS = [
         cat: 'peinture',
         name: 'Boîte ronde pour mastic ø 108 mm',
         short: 'Boîte cylindrique en fer blanc pour mastic, hauteur fabriquée selon votre demande.',
-        images: ['./static/product-images/13502.png'],
+        images: ['./static/product-images/13502.png', './static/product-images/boite-108-ouverte.webp', './static/product-images/boite-108-anneau.webp'],
         specs: [
             ['Matériau', 'Fer blanc'],
             ['Diamètre', '108 mm'],
