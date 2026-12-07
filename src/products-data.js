@@ -69,5 +69,21 @@ export const PRODUCTS = [
             ['Usage', 'Diluant']
         ],
         added: '2026-12-05'
+    },
+    {
+        id: 'boite-3kg-153',
+        cat: 'peinture',
+        name: 'Boîte ronde 3 kg ø 153 mm',
+        short: 'Boîte cylindrique en fer blanc avec couvercle, pour mastic, enduit et peinture. Hauteur modifiable selon votre demande.',
+        images: ['./static/product-images/boite-3kg-153.webp', './static/product-images/boite-3kg-153-ouverte.webp', './static/product-images/couvercle-153.webp'],
+        specs: [
+            ['Matériau', 'Fer blanc'],
+            ['Capacité', '3 kg'],
+            ['Diamètre', '153 mm'],
+            ['Hauteur', '185 mm (modifiable selon la demande)'],
+            ['Fermeture', 'Couvercle métallique'],
+            ['Usage', 'Mastic, enduit, peinture']
+        ],
+        added: '2026-12-07'
     }
 ];
