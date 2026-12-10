@@ -85,5 +85,22 @@ export const PRODUCTS = [
             ['Usage', 'Mastic, enduit, peinture']
         ],
         added: '2026-12-07'
+    },
+    {
+        id: 'seau-20kg',
+        cat: 'peinture',
+        name: 'Seau métallique 20 kg',
+        short: 'Seau cylindrique en fer blanc avec anse métallique, pour peinture, enduit et mastic. Fermeture par couvercle à griffes ou couvercle avec cerclage à levier.',
+        images: ['./static/product-images/seau-20kg.webp', './static/product-images/seau-20kg-couvercle.webp', './static/product-images/seau-20kg-cerceau.webp'],
+        specs: [
+            ['Matériau', 'Fer blanc'],
+            ['Capacité', '20 kg'],
+            ['Diamètre du fond', '275 mm'],
+            ['Hauteur', '350 mm'],
+            ['Anse', 'Métallique avec poignée'],
+            ['Fermeture', 'Couvercle à griffes ou cerclage à levier'],
+            ['Usage', 'Peinture, enduit, mastic']
+        ],
+        added: '2026-12-10'
     }
 ];
