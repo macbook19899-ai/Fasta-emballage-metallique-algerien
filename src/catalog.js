@@ -191,7 +191,15 @@ function renderProduct() {
     let idx = 0;
     const show = (i) => {
         idx = (i + p.images.length) % p.images.length;
-        document.getElementById('main-img').src = p.images[idx];
+        const img = document.getElementById('main-img');
+        img.src = p.images[idx];
+        if (img.animate) {
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            img.animate(reduce
+                ? [{ opacity: 0.6 }, { opacity: 1 }]
+                : [{ opacity: 0.6, filter: 'blur(2px)', transform: 'scale(0.98)' }, { opacity: 1, filter: 'blur(0)', transform: 'scale(1)' }],
+                { duration: 220, easing: 'cubic-bezier(0.23, 1, 0.32, 1)' });
+        }
         const counter = document.getElementById('gal-index');
         if (counter) counter.textContent = idx + 1;
         root.querySelectorAll('.product-thumbs button').forEach((x, j) => x.classList.toggle('active', j === idx));
@@ -221,3 +229,31 @@ function renderProduct() {
 renderHome();
 renderCatalog();
 renderProduct();
+
+// Apparition douce des blocs de l'accueil, une seule fois, au défilement
+function revealHome() {
+    if (!document.getElementById('home-categories') || !('IntersectionObserver' in window) || !Element.prototype.animate) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const items = document.querySelectorAll('.section-head, .category-card, #home-latest .product-card, .industry-card, .sustainability-card');
+    const io = new IntersectionObserver((entries) => {
+        let n = 0;
+        entries.forEach((e) => {
+            if (!e.isIntersecting) return;
+            const el = e.target;
+            io.unobserve(el);
+            el.classList.remove('rv-wait');
+            el.animate(reduce
+                ? [{ opacity: 0 }, { opacity: 1 }]
+                : [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'translateY(0)' }],
+                { duration: reduce ? 200 : 500, delay: Math.min(n, 4) * 60, easing: 'cubic-bezier(0.23, 1, 0.32, 1)', fill: 'backwards' });
+            n++;
+        });
+    }, { rootMargin: '0px 0px -60px 0px' });
+    items.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight) return; // déjà visible : on ne cache rien
+        el.classList.add('rv-wait');
+        io.observe(el);
+    });
+}
+revealHome();
