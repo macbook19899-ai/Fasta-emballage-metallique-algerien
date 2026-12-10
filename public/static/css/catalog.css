@@ -306,3 +306,27 @@ a.product-card {
     .product-actions .btn { width: 100%; justify-content: center; }
     .catalog-tab { font-size: 14px; padding: 9px 14px; }
 }
+
+/* ===== Mouvement (règles Emil Kowalski : transform/opacity, ease-out fort, < 300 ms) ===== */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+
+.submit-button { transition: background 0.2s, transform 160ms var(--ease-out); }
+.catalog-tab { transition: background 0.2s, color 0.2s, border-color 0.2s, transform 160ms var(--ease-out); }
+.gal-arrow { transition: background 0.2s, color 0.2s, transform 160ms var(--ease-out); }
+.nav-menu ul li a.nav-cta { transition: background 0.2s, color 0.2s, transform 160ms var(--ease-out); }
+
+/* Sur écran tactile, pas d'effet de survol qui reste collé après un appui */
+@media (hover: none) {
+    .btn-primary:hover, .cta-button:hover, .btn-dark:hover, .show-more-btn:hover, .btn-whatsapp:hover,
+    .category-card:hover, .industry-card:hover, .product-card:hover,
+    .product-card:hover img, .whatsapp-float:hover { transform: none; }
+}
+
+/* Appui : le bouton s'enfonce légèrement */
+.btn:active, .cta-button:active, .show-more-btn:active, .submit-button:active,
+.catalog-tab:active, .nav-menu ul li a.nav-cta:active { transform: scale(0.97); }
+.gal-arrow:active { transform: translateY(-50%) scale(0.94); }
+.whatsapp-float:active { transform: scale(0.95); }
+
+/* Apparition au défilement (accueil) : caché seulement quand le JS est prêt */
+.rv-wait { opacity: 0; }
