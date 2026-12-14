@@ -138,7 +138,9 @@ function renderProduct() {
     const meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', `${p.name} : ${p.short} Fabricant d'emballages métalliques en Algérie.`);
 
-    const similar = productsOf(p.cat).filter((x) => x.id !== p.id).slice(0, 3);
+    const variants = p.famille ? PRODUCTS.filter((x) => x.famille === p.famille && x.id !== p.id) : [];
+    const similar = productsOf(p.cat).filter((x) => x.id !== p.id && !variants.includes(x)).slice(0, 3);
+    const fermetures = p.fermetures || [];
 
     root.innerHTML = `
     <nav class="breadcrumb">
@@ -164,22 +166,48 @@ function renderProduct() {
             <h1>${esc(p.name)}</h1>
             <p class="product-lead">${esc(p.short)}</p>
 
-            <table class="spec-table">
-                ${p.specs.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}
-            </table>
+            <dl class="spec-list">
+                ${p.specs.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}
+            </dl>
 
             <div class="product-actions">
                 <a class="btn btn-whatsapp" href="${waLink(devisText(p))}" target="_blank"><i class="fab fa-whatsapp"></i> Devis par WhatsApp</a>
                 <a class="btn btn-dark" href="./index.html?message=${encodeURIComponent(devisText(p))}#contact"><i class="fas fa-envelope"></i> Devis par e-mail</a>
             </div>
+            ${p.fiche ? `<a class="tech-doc" href="${esc(p.fiche)}" target="_blank"><i class="fas fa-file-pdf"></i> Fiche technique (PDF)</a>` : ''}
 
             <ul class="product-assurances">
                 <li><i class="fas fa-industry"></i> Fabriqué à Constantine</li>
                 <li><i class="fas fa-print"></i> Impression personnalisée possible</li>
                 <li><i class="fas fa-truck"></i> Livraison en Algérie</li>
+                <li><i class="fas fa-recycle"></i> Acier 100 % recyclable</li>
             </ul>
         </div>
     </div>
+
+    ${fermetures.length ? `
+    <section class="prod-section">
+        <h2 class="line-title"><span>Fermetures disponibles</span></h2>
+        <div class="closure-grid">
+            ${fermetures.map((f) => `
+            <div class="closure-card">
+                <div class="closure-img">${f.image ? `<img src="${esc(f.image)}" alt="${esc(f.name)}" loading="lazy">` : '<i class="fas fa-circle-notch"></i>'}</div>
+                <p>${esc(f.name)}</p>
+            </div>`).join('')}
+        </div>
+    </section>` : ''}
+
+    ${p.plan ? `
+    <section class="prod-section">
+        <h2 class="line-title"><span>Plan technique</span></h2>
+        <div class="plan-box"><img src="${esc(p.plan)}" alt="Plan technique : ${esc(p.name)}" loading="lazy"></div>
+    </section>` : ''}
+
+    ${variants.length ? `
+    <section class="prod-section">
+        <h2 class="line-title"><span>Choisir un autre format</span></h2>
+        <div class="product-grid">${variants.map(productCard).join('')}</div>
+    </section>` : ''}
 
     ${similar.length ? `
     <div class="similar">
