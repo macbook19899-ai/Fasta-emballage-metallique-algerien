@@ -39,6 +39,11 @@ export const CATEGORIES = [
 //  images  : liste de photos (la première est la photo principale)
 //  specs   : liste de [caractéristique, valeur]
 //  added   : date d'ajout (AAAA-MM-JJ), sert pour "Nouveautés"
+//  Champs facultatifs (fiche technique) :
+//  fermetures : [{ name, image }] -> section "Fermetures disponibles"
+//  famille    : même valeur pour les formats d'une même gamme -> "Choisir un autre format"
+//  plan       : image du plan coté -> section "Plan technique"
+//  fiche      : lien vers un PDF -> bouton "Fiche technique (PDF)"
 export const PRODUCTS = [
     {
         id: 'boite-mastic-108',
@@ -52,6 +57,7 @@ export const PRODUCTS = [
             ['Hauteur', 'Sur mesure, selon la demande'],
             ['Usage', 'Mastic']
         ],
+        famille: 'boite-ronde',
         added: '2026-12-04'
     },
     {
@@ -67,6 +73,9 @@ export const PRODUCTS = [
             ['Hauteur', 'Sur mesure, selon la demande'],
             ['Fermeture', 'Bouchon verseur en plastique'],
             ['Usage', 'Diluant']
+        ],
+        fermetures: [
+            { name: 'Bouchon verseur en plastique', image: './static/product-images/bouchon-verseur.webp' }
         ],
         added: '2026-12-05'
     },
@@ -84,6 +93,10 @@ export const PRODUCTS = [
             ['Fermeture', 'Couvercle métallique'],
             ['Usage', 'Mastic, enduit, peinture']
         ],
+        fermetures: [
+            { name: 'Couvercle métallique ø 153 mm', image: './static/product-images/couvercle-153.webp' }
+        ],
+        famille: 'boite-ronde',
         added: '2026-12-07'
     },
     {
@@ -100,6 +113,10 @@ export const PRODUCTS = [
             ['Anse', 'Métallique avec poignée'],
             ['Fermeture', 'Couvercle à griffes ou cerclage à levier'],
             ['Usage', 'Peinture, enduit, mastic']
+        ],
+        fermetures: [
+            { name: 'Couvercle à griffes', image: './static/product-images/seau-20kg-couvercle.webp' },
+            { name: 'Couvercle avec cerclage à levier', image: './static/product-images/seau-20kg-cerceau.webp' }
         ],
         added: '2026-12-10'
     }
