@@ -408,3 +408,32 @@ a.product-card {
     .hero .container { grid-template-columns: 1.3fr 1fr; }
     .hero-content { max-width: none; }
 }
+
+/* ===== Thème A « Library » : acier clair, bleu FASTA, Familjen Grotesk ===== */
+:root {
+    --accent: #1f4a7a;
+    --accent-dark: #163a61;
+    --accent-soft: #e6edf4;
+    --steel-pale: #c9d4de;
+    --font-display: 'Familjen Grotesk', 'Inter', system-ui, sans-serif;
+}
+
+h1, h2 { font-weight: 600; letter-spacing: -0.025em; }
+
+.hero { color: var(--ink); background: var(--steel-pale); }
+.hero::before { display: none; }
+.hero h1 { color: var(--ink); font-weight: 500; font-size: clamp(38px, 4.4vw, 64px); line-height: 1.02; }
+.hero h1 span { color: var(--accent); }
+.hero p { color: var(--ink-soft); }
+.hero .btn-ghost { color: var(--ink); background: transparent; border-color: rgba(17,20,24,0.3); }
+.hero .btn-ghost:hover { background: rgba(17,20,24,0.06); }
+.hero-visual img { box-shadow: 0 20px 40px rgba(31,42,54,0.18) !important; }
+
+.highlights { background: #b9c6d2; color: var(--ink); }
+.highlight { border-left-color: rgba(17,20,24,0.1); }
+.highlight span { color: var(--ink-soft); }
+
+.btn-primary, .cta-button, .submit-button, .nav-menu ul li a.nav-cta { background: #2e3a46; }
+.btn-primary:hover, .cta-button:hover, .submit-button:hover, .nav-menu ul li a.nav-cta:hover { background: #1b232c; }
+
+@media (max-width: 960px) { .highlight { border-top-color: rgba(17,20,24,0.1); } }
