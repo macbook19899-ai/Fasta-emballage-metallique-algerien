@@ -395,3 +395,16 @@ a.product-card {
     .spec-list { grid-template-columns: 1fr; }
     .line-title { font-size: 20px; gap: 12px; }
 }
+
+/* ===== Lisibilité (revue Taste Skill) ===== */
+/* Boutons orange : texte blanc lisible (contraste ≥ 4.5:1) */
+.btn-primary, .cta-button, .submit-button, .nav-menu ul li a.nav-cta { background: #b4521a; }
+.btn-primary:hover, .cta-button:hover, .submit-button:hover, .nav-menu ul li a.nav-cta:hover { background: #9a4514; }
+
+/* Titre d'accueil plus compact : deux lignes sur ordinateur */
+.hero h1 { font-size: clamp(34px, 3.3vw, 48px); line-height: 1.08; }
+.hero h1 span { display: block; }
+@media (min-width: 961px) {
+    .hero .container { grid-template-columns: 1.3fr 1fr; }
+    .hero-content { max-width: none; }
+}
